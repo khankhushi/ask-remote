@@ -99,6 +99,7 @@
     "domain": "the frontend"
   },
   "linkedin": {
+    "enabled": false,
     "location": "Portugal",
     "queries": [
       "frontend engineer",

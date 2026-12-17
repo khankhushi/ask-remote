@@ -15,6 +15,7 @@ import concurrent.futures as cf
 import datetime as dt
 import html
 import json
+import os
 import random
 import re
 import sqlite3
@@ -24,11 +25,10 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-if not (ROOT / "profile.json").exists():
-    sys.exit(
-        "No profile.json yet. Run:  cp profile.example.json profile.json  and edit it (see README.md)."
-    )
-PROFILE = json.loads((ROOT / "profile.json").read_text())
+PROFILE_PATH = Path(os.environ.get("ASKREMOTE_PROFILE") or ROOT / "profile.json")
+if not PROFILE_PATH.exists():
+    sys.exit("No profile.json yet. Run:  cp profile.example.json profile.json  and edit it.")
+PROFILE = json.loads(PROFILE_PATH.read_text())
 LOC = PROFILE["location"]
 FILTERS = PROFILE.get("filters", {})
 WATCH = json.loads((ROOT / "watchlist.json").read_text())["companies"]

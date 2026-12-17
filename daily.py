@@ -106,16 +106,18 @@ NICHE_RE = re.compile(PROFILE.get("niche_regex") or r"(?!x)x", re.I)
 
 
 def fetch_all():
-    srcs = (
+    srcs = [
         radar.src_remotive,
         radar.src_remoteok,
         radar.src_himalayas,
         radar.src_jobicy,
         radar.src_hn,
         radar.src_watchlist,
-        src_linkedin,
         src_yc,
-    )
+    ]
+    # off by default: LinkedIn's terms don't allow automated collection
+    if LI.get("enabled"):
+        srcs.append(src_linkedin)
     jobs = []
     with cf.ThreadPoolExecutor(8) as ex:
         for f, r in zip(srcs, ex.map(safe_src, srcs)):

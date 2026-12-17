@@ -4,7 +4,7 @@ askremote helps you find a remote job at a company in another country. Each morn
 
 ## Features
 
-- Daily picks from Remotive, RemoteOK, Himalayas, Jobicy, Hacker News "Who is hiring", LinkedIn, the YC jobs board and the company career pages you list.
+- Daily picks from Remotive, RemoteOK, Himalayas, Jobicy, Hacker News "Who is hiring", the YC jobs board and the company career pages you list. LinkedIn can be added too (see below).
 - Filters you control: years of experience, job titles, posting age, full-time only, companies to skip.
 - Remote roles rank first. Office roles that fit well still appear, up to two a day, each with an estimate of how likely a remote ask is to work.
 - A time-zone check that works out how much of the company's working day you can cover, such as "6 hours: 09:00-15:00 your time, 14:00-20:00 mine".
@@ -28,6 +28,8 @@ cp templates/resume.example.tex templates/resume.tex
 ```
 
 Fill in `profile.json` with your details and filters, put your resume into `templates/resume.tex` (Jake's Resume format, one page), and set `resume.template_tex` to that file. `profile.example.json` shows every setting.
+
+LinkedIn is off by default because its terms don't allow automated collection. If you're comfortable with that, set `linkedin.enabled` to `true` in your profile. It only reads the public job pages, slowly, and never logs in.
 
 ## Usage
 
