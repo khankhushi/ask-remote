@@ -1193,7 +1193,7 @@ def write_index():
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jobs to apply</title><style>{PAGE_CSS}</style></head><body><main><h1>Jobs to apply</h1>
 <div class="btns"><a class="btn primary" href="My%20applications.html">My applications log</a>
-<a class="btn" href="Remote%20playbook.html">Remote playbook (what worked for others)</a></div>
+<a class="btn" href="Remote%20playbook.html">Remote playbook</a></div>
 <p class="sub">{len(metas)} roles · newest first · updated {dt.datetime.now():%d %b, %H:%M}. Open a role's apply kit, copy what you need, upload the resume.</p>
 {''.join(body) or '<p>No roles yet.</p>'}</main></body></html>"""
     (OUT / "START HERE.html").write_text(page)

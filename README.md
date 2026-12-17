@@ -4,6 +4,8 @@
 
 askremote helps you find a remote job at a company in another country. Each morning it picks the roles you fit best, builds a resume for each one, and writes the messages to send. Office roles that fit well stay in the list, and askremote helps you ask for them to be remote.
 
+![A remote proposal for an office role](docs/remote-proposal.png)
+
 ## Features
 
 - Daily picks from Remotive, RemoteOK, Himalayas, Jobicy, Hacker News "Who is hiring", the YC jobs board and the company career pages you list. LinkedIn can be added too (see below).
@@ -70,7 +72,11 @@ python3 radar.py prep "Acme"    # interview prep sheet
 
 ## What you get
 
-Everything opens in your browser from the `output/` folder.
+The scripts create an `output/` folder the first time you run them. It isn't part of the repo, and everything in it opens in your browser.
+
+![The daily list](docs/daily-list.png)
+
+![An apply kit](docs/apply-kit.png)
 
 - `START HERE.html`: today's roles and earlier ones.
 - One folder per role, with `Apply kit.html`, the resume as a PDF and its LaTeX source.
