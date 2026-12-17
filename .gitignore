@@ -1,0 +1,16 @@
+# your personal data, never commit it
+profile.json
+data/
+work/
+output/
+outreach/
+prep/
+report.html
+templates/*.tex
+!templates/resume.example.tex
+*.pdf
+*.log
+*.aux
+*.out
+__pycache__/
+.DS_Store

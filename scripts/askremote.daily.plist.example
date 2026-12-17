@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- macOS: copy to ~/Library/LaunchAgents/askremote.daily.plist, replace /PATH/TO/ask-remote, then:
+     launchctl load ~/Library/LaunchAgents/askremote.daily.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>askremote.daily</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>/PATH/TO/ask-remote/scripts/run.sh</string>
+  </array>
+  <!-- every day at 09:00; if the Mac was asleep, it runs when it wakes -->
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key><integer>9</integer>
+    <key>Minute</key><integer>0</integer>
+  </dict>
+</dict>
+</plist>

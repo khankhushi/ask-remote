@@ -1,0 +1,348 @@
+{
+  "_note": "Example list of company career pages to watch, mostly data tooling, customer data and applied-AI companies. Replace it with companies you'd actually want to work for. tier=startup means the founder is probably still reachable. The slug is in the careers URL: boards.greenhouse.io/<slug>, jobs.lever.co/<slug>, jobs.ashbyhq.com/<slug>.",
+  "companies": [
+    {
+      "name": "Hightouch",
+      "ats": "ashby",
+      "slug": "hightouch",
+      "tier": "startup",
+      "why": "reverse ETL / composable CDP: identity resolution is their product"
+    },
+    {
+      "name": "Amperity",
+      "ats": "greenhouse",
+      "slug": "amperity",
+      "tier": "scaleup",
+      "why": "CDP built around identity resolution"
+    },
+    {
+      "name": "Simon Data",
+      "ats": "ashby",
+      "slug": "simondata",
+      "tier": "startup",
+      "why": "CDP + marketing orchestration"
+    },
+    {
+      "name": "Iterable",
+      "ats": "ashby",
+      "slug": "iterable",
+      "tier": "scaleup",
+      "why": "lifecycle marketing platform"
+    },
+    {
+      "name": "Customer.io",
+      "ats": "greenhouse",
+      "slug": "customerio",
+      "tier": "scaleup",
+      "why": "lifecycle messaging + data pipelines, fully remote"
+    },
+    {
+      "name": "Braze",
+      "ats": "greenhouse",
+      "slug": "braze",
+      "tier": "scaleup",
+      "why": "customer engagement platform"
+    },
+    {
+      "name": "Bloomreach",
+      "ats": "greenhouse",
+      "slug": "bloomreach",
+      "tier": "scaleup",
+      "why": "CDP + personalisation"
+    },
+    {
+      "name": "Klaviyo",
+      "ats": "greenhouse",
+      "slug": "klaviyo",
+      "tier": "scaleup",
+      "why": "customer data + marketing automation"
+    },
+    {
+      "name": "Movable Ink",
+      "ats": "greenhouse",
+      "slug": "movableink",
+      "tier": "scaleup",
+      "why": "personalised content for CRM teams"
+    },
+    {
+      "name": "Insider",
+      "ats": "greenhouse",
+      "slug": "insider",
+      "tier": "scaleup",
+      "why": "CDP + cross-channel marketing"
+    },
+    {
+      "name": "Optimove",
+      "ats": "greenhouse",
+      "slug": "optimove",
+      "tier": "scaleup",
+      "why": "CRM marketing / customer data"
+    },
+    {
+      "name": "Zeta Global",
+      "ats": "lever",
+      "slug": "zeta",
+      "tier": "scaleup",
+      "why": "identity graph + marketing platform"
+    },
+    {
+      "name": "Airship",
+      "ats": "greenhouse",
+      "slug": "airship",
+      "tier": "scaleup",
+      "why": "customer engagement"
+    },
+    {
+      "name": "Knock",
+      "ats": "ashby",
+      "slug": "knock",
+      "tier": "startup",
+      "why": "notification infra for lifecycle messaging"
+    },
+    {
+      "name": "Resend",
+      "ats": "ashby",
+      "slug": "resend",
+      "tier": "startup",
+      "why": "email for developers, remote"
+    },
+    {
+      "name": "Attio",
+      "ats": "ashby",
+      "slug": "attio",
+      "tier": "startup",
+      "why": "data-first CRM"
+    },
+    {
+      "name": "Planhat",
+      "ats": "ashby",
+      "slug": "planhat",
+      "tier": "startup",
+      "why": "customer platform built on unified customer data"
+    },
+    {
+      "name": "Vitally",
+      "ats": "ashby",
+      "slug": "vitally",
+      "tier": "startup",
+      "why": "customer success platform, customer data"
+    },
+    {
+      "name": "Gainsight",
+      "ats": "ashby",
+      "slug": "gainsight",
+      "tier": "scaleup",
+      "why": "customer success platform"
+    },
+    {
+      "name": "Amplitude",
+      "ats": "ashby",
+      "slug": "amplitude",
+      "tier": "scaleup",
+      "why": "product analytics + CDP"
+    },
+    {
+      "name": "Mixpanel",
+      "ats": "greenhouse",
+      "slug": "mixpanel",
+      "tier": "scaleup",
+      "why": "product analytics"
+    },
+    {
+      "name": "PostHog",
+      "ats": "ashby",
+      "slug": "posthog",
+      "tier": "startup",
+      "why": "product analytics + CDP, fully remote"
+    },
+    {
+      "name": "Atlan",
+      "ats": "ashby",
+      "slug": "atlan",
+      "tier": "startup",
+      "why": "data catalog, remote-first"
+    },
+    {
+      "name": "Airbyte",
+      "ats": "ashby",
+      "slug": "airbyte",
+      "tier": "startup",
+      "why": "data integration / ELT, remote"
+    },
+    {
+      "name": "Fivetran",
+      "ats": "greenhouse",
+      "slug": "fivetran",
+      "tier": "scaleup",
+      "why": "data integration"
+    },
+    {
+      "name": "Astronomer",
+      "ats": "ashby",
+      "slug": "astronomer",
+      "tier": "scaleup",
+      "why": "managed Airflow"
+    },
+    {
+      "name": "MotherDuck",
+      "ats": "ashby",
+      "slug": "motherduck",
+      "tier": "startup",
+      "why": "DuckDB in the cloud"
+    },
+    {
+      "name": "Hex",
+      "ats": "ashby",
+      "slug": "hex",
+      "tier": "startup",
+      "why": "data workspace"
+    },
+    {
+      "name": "Omni",
+      "ats": "ashby",
+      "slug": "omni",
+      "tier": "startup",
+      "why": "BI / semantic layer"
+    },
+    {
+      "name": "Cube",
+      "ats": "ashby",
+      "slug": "cube",
+      "tier": "startup",
+      "why": "semantic layer, remote"
+    },
+    {
+      "name": "Lightdash",
+      "ats": "ashby",
+      "slug": "lightdash",
+      "tier": "startup",
+      "why": "dbt-native BI, remote"
+    },
+    {
+      "name": "Monte Carlo",
+      "ats": "ashby",
+      "slug": "montecarlodata",
+      "tier": "scaleup",
+      "why": "data quality and observability"
+    },
+    {
+      "name": "Sigma",
+      "ats": "greenhouse",
+      "slug": "sigmacomputing",
+      "tier": "scaleup",
+      "why": "cloud BI on Snowflake"
+    },
+    {
+      "name": "Metabase",
+      "ats": "lever",
+      "slug": "metabase",
+      "tier": "startup",
+      "why": "open-source BI, fully remote"
+    },
+    {
+      "name": "Supabase",
+      "ats": "ashby",
+      "slug": "supabase",
+      "tier": "startup",
+      "why": "fully remote, hires worldwide"
+    },
+    {
+      "name": "Zapier",
+      "ats": "ashby",
+      "slug": "zapier",
+      "tier": "scaleup",
+      "why": "fully remote, integrations"
+    },
+    {
+      "name": "GitLab",
+      "ats": "greenhouse",
+      "slug": "gitlab",
+      "tier": "scaleup",
+      "why": "all-remote, hires in many countries"
+    },
+    {
+      "name": "Oyster",
+      "ats": "ashby",
+      "slug": "oyster",
+      "tier": "startup",
+      "why": "remote-first, hires globally"
+    },
+    {
+      "name": "Paddle",
+      "ats": "ashby",
+      "slug": "paddle",
+      "tier": "scaleup",
+      "why": "billing data, remote"
+    },
+    {
+      "name": "Ema",
+      "ats": "ashby",
+      "slug": "ema",
+      "tier": "startup",
+      "why": "agentic AI for enterprises"
+    },
+    {
+      "name": "Sarvam",
+      "ats": "ashby",
+      "slug": "sarvam",
+      "tier": "scaleup",
+      "why": "AI lab, deployment roles"
+    },
+    {
+      "name": "Cognition",
+      "ats": "ashby",
+      "slug": "cognition",
+      "tier": "scaleup",
+      "why": "AI coding agents (Devin)"
+    },
+    {
+      "name": "Notion",
+      "ats": "ashby",
+      "slug": "notion",
+      "tier": "scaleup",
+      "why": "workspace software, forward-deployed roles"
+    },
+    {
+      "name": "OpenAI",
+      "ats": "ashby",
+      "slug": "openai",
+      "tier": "scaleup",
+      "why": "AI lab, applied AI roles"
+    },
+    {
+      "name": "ElevenLabs",
+      "ats": "ashby",
+      "slug": "ElevenLabs",
+      "tier": "scaleup",
+      "why": "voice AI, deployment roles"
+    },
+    {
+      "name": "Composio",
+      "ats": "ashby",
+      "slug": "composio",
+      "tier": "startup",
+      "why": "tool integrations for AI agents"
+    },
+    {
+      "name": "Anthropic",
+      "ats": "greenhouse",
+      "slug": "anthropic",
+      "tier": "scaleup",
+      "why": "AI lab, applied AI roles"
+    },
+    {
+      "name": "Netomi",
+      "ats": "lever",
+      "slug": "netomi",
+      "tier": "startup",
+      "why": "AI customer service"
+    },
+    {
+      "name": "Enterpret",
+      "ats": "greenhouse",
+      "slug": "enterpret",
+      "tier": "startup",
+      "why": "customer feedback analytics"
+    }
+  ]
+}

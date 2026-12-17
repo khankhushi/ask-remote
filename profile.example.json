@@ -1,0 +1,200 @@
+{
+  "_readme": "Copy this file to profile.json and replace everything with your own details. profile.json is gitignored. README.md explains every field.",
+  "name": "Sam Rivera",
+  "headline": "Frontend Developer at Example Studio since 2022",
+  "experience_years": 4,
+  "links": {
+    "github": "https://github.com/your-handle",
+    "linkedin": "https://www.linkedin.com/in/your-handle",
+    "x": "https://x.com/your-handle"
+  },
+  "location": {
+    "lives_in": "Lisbon, Portugal",
+    "timezone": "Europe/Lisbon",
+    "flex_hours": [
+      8,
+      20
+    ],
+    "home_country": "Portugal",
+    "home_markers": [
+      "portugal",
+      "lisbon",
+      "porto",
+      "europe",
+      "emea",
+      "eu "
+    ],
+    "preferred_cities": [
+      "lisbon"
+    ],
+    "anywhere_markers": [
+      "worldwide",
+      "anywhere",
+      "global",
+      "work from anywhere"
+    ],
+    "maybe_markers": [
+      "remote",
+      "cet",
+      "utc"
+    ],
+    "ok_remote_regions_regex": "europe|emea|eu|cet|utc",
+    "blocked_markers": [
+      "us only",
+      "usa only",
+      "us-only",
+      "us based",
+      "us-based",
+      "united states only",
+      "canada only",
+      "north america",
+      "americas",
+      "latam",
+      "apac only"
+    ],
+    "no_work_rights_regex": "us|u\\.s\\.|usa|united states|canada|uk|united kingdom|australia",
+    "overlap": "full UK and CET working days, or until 1pm US Eastern",
+    "remote_pitch_max_per_day": 2
+  },
+  "daily": {
+    "picks_per_day": 5
+  },
+  "filters": {
+    "max_years_asked": 6,
+    "max_years_stretch": 7,
+    "max_age_days": 30,
+    "exclude_titles": "\\b(intern|internship|principal|director|vp|vice president|head of)\\b",
+    "keep_titles": "",
+    "min_stack_overlap": 1,
+    "max_missing_tech": 2,
+    "full_time_only": false,
+    "avoid_poor_work_life_balance": false,
+    "blocked_companies": []
+  },
+  "positioning": "I build fast, accessible web interfaces and the design systems behind them.",
+  "my_stack": [
+    "javascript",
+    "html/css",
+    "figma",
+    "docker/k8s"
+  ],
+  "story": [
+    "Example Studio, Frontend Developer (2022 - now): rebuilt the checkout in React and TypeScript, page load down 40%, led the move to a shared component library used by 4 teams.",
+    "Before that: 2 years building client websites at a small agency."
+  ],
+  "niche_regex": "design system|accessibility|a11y|web performance",
+  "resume": {
+    "template_tex": "templates/resume.example.tex",
+    "pdf_name": "Sam_Rivera_Resume",
+    "body_marker": "%-----------SUMMARY",
+    "never_mention": [],
+    "skills_section": "Skills"
+  },
+  "warm_intro_keywords": [
+    "Example Studio",
+    "University of Lisbon"
+  ],
+  "outreach": {
+    "subject_hook": "I rebuilt a React checkout and cut load time 40%",
+    "domain": "the frontend"
+  },
+  "linkedin": {
+    "location": "Portugal",
+    "queries": [
+      "frontend engineer",
+      "front end developer",
+      "react developer",
+      "design systems engineer",
+      "full stack engineer"
+    ]
+  },
+  "yc": {
+    "roles": [
+      "software-engineer"
+    ],
+    "locations": [
+      "remote"
+    ]
+  },
+  "jobicy_tags": [
+    "react",
+    "javascript",
+    "frontend"
+  ],
+  "search_queries": [
+    "frontend engineer",
+    "front end developer",
+    "react",
+    "design systems",
+    "full stack engineer",
+    "typescript"
+  ],
+  "title_weights": {
+    "design system": 40,
+    "frontend": 38,
+    "front end": 38,
+    "front-end": 38,
+    "react": 34,
+    "ui engineer": 34,
+    "web engineer": 28,
+    "full stack": 24,
+    "fullstack": 24,
+    "full-stack": 24,
+    "javascript": 22,
+    "typescript": 22,
+    "software engineer": 12,
+    "developer": 10
+  },
+  "skill_keywords": [
+    "react",
+    "typescript",
+    "javascript",
+    "next.js",
+    "css",
+    "tailwind",
+    "accessibility",
+    "a11y",
+    "design system",
+    "storybook",
+    "performance",
+    "testing",
+    "figma",
+    "graphql",
+    "node"
+  ],
+  "role_types": [
+    [
+      "Frontend",
+      "front ?end|frontend|ui engineer|react|web engineer"
+    ],
+    [
+      "Design systems",
+      "design system"
+    ],
+    [
+      "Full stack",
+      "full ?stack|fullstack"
+    ]
+  ],
+  "categories": {
+    "frontend": "front|react|ui|design|web",
+    "general": "."
+  },
+  "proof_points": {
+    "frontend": [
+      "At Example Studio I rebuilt our checkout in React and TypeScript and cut page load time by 40%.",
+      "I also led the move to a shared component library that four teams now build on."
+    ],
+    "general": [
+      "I've shipped production web apps for 4 years, most recently a React checkout that loads 40% faster.",
+      "I care about the boring parts too: tests, accessibility, and docs other teams can follow."
+    ]
+  },
+  "skills_bank": {
+    "react": "Rebuilt the checkout in React + TypeScript, 40% faster page loads",
+    "design system": "Led the shared component library used by 4 teams",
+    "accessibility": "Fixed keyboard and screen-reader issues across the checkout flow",
+    "performance": "Cut page load time 40% with code splitting and image work"
+  },
+  "kit_templates": {}
+}
