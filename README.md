@@ -1,5 +1,7 @@
 # askremote
 
+[![tests](https://github.com/khankhushi/ask-remote/actions/workflows/tests.yml/badge.svg)](https://github.com/khankhushi/ask-remote/actions/workflows/tests.yml)
+
 askremote helps you find a remote job at a company in another country. Each morning it picks the roles you fit best, builds a resume for each one, and writes the messages to send. Office roles that fit well stay in the list, and askremote helps you ask for them to be remote.
 
 ## Features
@@ -48,6 +50,8 @@ python3 daily.py applied "Acme" --status replied
 python3 daily.py applied "Globex" --role "Frontend Engineer" --remote-ask asked
 python3 daily.py apps
 ```
+
+Run the tests with `python3 -m unittest discover -s tests -t .`
 
 To run it every morning, use `scripts/askremote.daily.plist.example` on a Mac, or this cron line on Linux:
 
